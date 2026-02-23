@@ -1,0 +1,14 @@
+{
+  "name": "csc5041-lab01-html-git",
+  "version": "1.0.0",
+  "description": "CSC 5041 Lab 1 — Web Foundations, HTML5, and Git",
+  "scripts": {
+    "test": "jest --verbose"
+  },
+  "jest": {
+    "testMatch": ["**/tests/**/*.js"]
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
